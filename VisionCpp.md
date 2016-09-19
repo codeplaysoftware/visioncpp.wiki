@@ -1,0 +1,4 @@
+Codeplay Software Ltd. <<visioncpp@codeplay.com>>
+
+![VisionCpp](https://camo.githubusercontent.com/8e7c0ca740b06f7cf5f8f2fd07905869b3224f97/68747470733a2f2f7777772e636f6465706c61792e636f6d2f7075626c69632f75706c6f616465642f7075626c69632f636f6d70757465766973696f6e2e706e67)
+Welcome to the visioncpp wiki!
