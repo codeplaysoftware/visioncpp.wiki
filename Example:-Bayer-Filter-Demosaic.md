@@ -1,6 +1,9 @@
 # Bayer Filter in VisionCpp
 
 ### Bayer Filter
+
+Link for the example [here](https://github.com/codeplaysoftware/visioncpp/blob/master/examples/bayer_filter.cpp)
+
 The Bayer filter is a common approach for designing a colour filter array for a camera.
 
 In the Bayer filter array, the camera is designed to have 1 sensor to capture Red colours, 2 sensors to capture Green colours and 1 sensor to capture Blue colour. Half of the sensors are green since the human eyes is more sensible to green colours. There are 4 different patterns how the filter array can be designed RGGB, BGGR, GBGR, GRGB. In the image below [1], it is possible to see how a Bayer filter array is usually designed.
