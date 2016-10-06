@@ -1,4 +1,4 @@
-# Implementing Harris Corner Detector in VisionCPP
+# Implementing Harris Corner Detector in VisionCpp
 
 VisionCpp is a powerful tool to write Computer Vision algorithms for high performance computing. One really famous algorithm which has many applications is the Harris Corner detector [1]. Corners are important keypoints in a image. Those points can be used to detect objects, classify images, create panoramic scenes and generate 3D reconstruction.
 
