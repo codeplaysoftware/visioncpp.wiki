@@ -208,11 +208,12 @@ To implement the G channel interpolation, we have two patterns:
 
 The image below show the raw Bayer format image ( left ) and the result image ( right ) after the demosaic node was applied.
 
-|Reference Image|Harris Corner Detector|
+|Reference Image [2] |Harris Corner Detector|
 |-----|-----|
 |![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/edinburgh_bayer.png)|![Harris Corner Detection Result Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/edinburgh_demosaic.png)|
 
 ### References
 
 [1] https://en.wikipedia.org/wiki/Bayer_filter#/media/File:Bayer_pattern_on_sensor.svg
+[2] https://pixabay.com/p-1138609/
 
