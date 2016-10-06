@@ -2,7 +2,7 @@
 
 ### Bayer Filter
 
-Link for the example [here](https://github.com/codeplaysoftware/visioncpp/blob/master/examples/bayer_filter.cpp)
+To see the whole code of this example: [link](https://github.com/codeplaysoftware/visioncpp/blob/master/examples/bayer_filter.cpp)
 
 The Bayer filter is a common approach for designing a colour filter array for a camera.
 
