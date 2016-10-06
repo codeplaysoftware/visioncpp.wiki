@@ -6,7 +6,7 @@ The Bayer filter is a common approach for designing a colour filter array for a 
 In the Bayer filter array, the camera is designed to have 1 sensor to capture Red colours, 2 sensors to capture Green colours and 1 sensor to capture Blue colour. Half of the sensors are green since the human eyes is more sensible to green colours. There are 4 different patterns how the filter array can be designed RGGB, BGGR, GBGR, GRGB. In the image below [1], it is possible to see how a Bayer filter array is usually designed.
 
 ![Bayer Filter]
-(https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/bayer_image.png)
+(https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/bayer_image.png=512x)
 
 This tutorial aims to show implement details of the demosaic method in VisionCpp framework. The demosaic method converts the Bayer filter array to RGB. This method computes an interpolation for the 2 missing channels in each pixel. Since it is done per pixel, it fits well for the parallel implementation. Only one kernel is needed. As mentioned before, there are four different patterns of the Bayer filter. For this example we are going to use the RGGB pattern.
 
@@ -24,7 +24,7 @@ struct BayerRGGBToBGR {
 ### R and B channels interpolation
 There are 4 different cases that can be used for R and B channels creation.
 
-![R and G Interpolation](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/R_G_interpolation.png)
+![R and G Interpolation](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/R_B_interpolation.png)
 
 Since we know in advance the pattern we are using (RGGB), we can know the current case by the index.
 
@@ -207,7 +207,7 @@ The image below show the raw Bayer format image ( left ) and the result image ( 
 
 |Reference Image|Harris Corner Detector|
 |-----|-----|
-|![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/edinburgh_bayer.png = 512x)|![Harris Corner Detection Result Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/edinburgh_demosaic.png =512x)|
+|![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/edinburgh_bayer.png)|![Harris Corner Detection Result Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/edinburgh_demosaic.png)|
 
 ### References
 
