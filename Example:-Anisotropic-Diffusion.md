@@ -141,7 +141,7 @@ for (int i = 0; i < iters; i++) {
 visioncpp::execute<visioncpp::policy::Fuse, 32, 32, 16, 16>(exec3, dev);
 ```
 
-The steps above computed a simplified version of the anisotropic diffusion. The images [2] below show the results. As we can see, it smooths the image preserving the edge information.
+The steps above computed a simplified version of the anisotropic diffusion. The images below show the results. As we can see, it smooths the image preserving the edge information.
 
 
 |Reference Image [2] |Result|
