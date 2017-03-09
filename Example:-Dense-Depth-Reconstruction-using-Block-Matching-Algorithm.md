@@ -65,7 +65,7 @@ auto depth = visioncpp::neighbour_operation<
 
 To implement the block matching algorithm, two auxiliary functions were created for a clear implementation. We implemented the sum of the absolute differences (SAD) to get the best match and the getBlock function that gets the block from current pixel position.
 
-´´´cpp
+```cpp
 struct Stereo_BMA {
   // function that computes the sum of absolute difference of two blocks
   float SAD(const float im1[blockSize * blockSize],
@@ -89,11 +89,10 @@ struct Stereo_BMA {
     }
   }
 };
-´´´
-
+```
 The functor of the block matching algorithm is shown below. The block matching algorithm gets the current block from the first image and computes the SAD from the blocks from the second image getting the location of the second image with lowest SAD. It return the disparity values which is the difference between the current pixel and the best SAD location.
 
-´´´cpp
+```cpp
 // Stereo block matching algorithm for depth map reconstruction
 struct Stereo_BMA {
   // function that computes the depth map
@@ -126,45 +125,45 @@ struct Stereo_BMA {
     return visioncpp::pixel::U8C1(I.I_c - bestJ);
   }
 };
-´´´
+```
 
 After computing the depth map, we scale the depth values for a better visualization of the result. To get the real measurement of the depth map we need to calibrate the camera first, but in this example we are just showing the implementation of the block matching algorithm.
 
-´´´cpp
+```cpp
 // scale to display
 auto scale_node = visioncpp::terminal<float, visioncpp::memory_type::Const>(
     static_cast<float>(8.0f));
 auto display =
     visioncpp::point_operation<visioncpp::OP_Scale>(depth, scale_node);
-´´´
+```
 
 The last step of the VisionCpp examples is always to assign the result to a terminal node and execute the expression tree.
 
-´´´cpp
+```cpp
 // assign to the output
 auto exec = visioncpp::assign(out, display);
  
 // execute expression tree
 visioncpp::execute<visioncpp::policy::Fuse, SM, SM, SM, SM>(exec, dev);
-´´´
+```
 
 Now we can display our results.
 
-´´´cpp
+```cpp
 // Display results
 cv::imshow("Image left", input_l);
 cv::imshow("Image right", input_r);
 cv::imshow("Depth Map", outputImage);
-´´´
+```
 
 ###Result
 In the image below we can see the left image, right image, and the depth map computed using the block matching algorithm. The parameters used were 11 for block size and 25 for maximum disparity.
 
 |Image Left|
 |----|
-|![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_l_color.png)|
+|![image_left](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_l_color.png)|
 |Image Right|
-|-----|
+|----|
 |![image_right](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_r_color.png)|
 |Result|
 |![result](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/result.png)|
