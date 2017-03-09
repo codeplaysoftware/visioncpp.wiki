@@ -159,12 +159,11 @@ cv::imshow("Depth Map", outputImage);
 ###Result
 In the image below we can see the left image, right image, and the depth map computed using the block matching algorithm. The parameters used were 11 for block size and 25 for maximum disparity.
 
-|Image Left|
-|----|
+|Image Left|Image Right|
+|----|----|
 |![image_left](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_l_color.png)|
-|Image Right|
-|----|
 |![image_right](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_r_color.png)|
 |Result|
+|----|
 |![result](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/result.png)|
 
