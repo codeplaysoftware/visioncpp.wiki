@@ -144,9 +144,13 @@ visioncpp::execute<visioncpp::policy::Fuse, 32, 32, 16, 16>(exec3, dev);
 The steps above computed a simplified version of the anisotropic diffusion. The images below show the results. As we can see, it smooths the image preserving the edge information.
 
 
-|Reference Image [2] |Result|
-|-----|-----|
-|![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara.png)|![Result Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara_anisotropic.png)|
+|Reference Image[2]|
+|---|
+|![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara.png)|
+
+|Anisotropic Diffusion|
+|---|
+|![anisotropic](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara_anisotropic.png)|
 
 ## References
 
