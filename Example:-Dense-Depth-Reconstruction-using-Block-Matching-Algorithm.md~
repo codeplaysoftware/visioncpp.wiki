@@ -7,11 +7,11 @@ This tutorial shows how to implement dense depth reconstruction from two images 
 
 Using two images we are able to infer the depth by knowing where two corresponding pixels are. It is an important task in many applications in computer vision like object recognition, localization and mapping. The diagram below shows how to compute the depth using two images.
 
-[!disparity](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/disparity.png)
+![disparity](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/disparity.png)
 
 We have object X and its projection in both cameras (x and x').  By knowing the correspondent points in both images, we can calculate the disparity, which will give us the difference between the location of the object from the left image to the right image. see the equation used for this calculation below. When objects are close to the camera this difference is big, when objects are far this difference is small.
 
-[!disparity_eq](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/disparity_eq.gif)
+![disparity_eq](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/disparity_eq.gif)
 
 The theory is really intuitive, however to find the correspondent pixels is the main challenge for this problem. To find the correspondent points we are going to use the block matching algorithm. The block matching algorithm will get a region in the first image and try to find the most similar region in the second image using metrics.
 
@@ -161,8 +161,7 @@ In the image below we can see the left image, right image, and the depth map com
 
 |Image Left|Image Right|
 |----|----|
-|![image_left](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_l_color.png)|
-|![image_right](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_r_color.png)|
+|![image_left](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_l_color.png)|![image_right](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_r_color.png)|
 |Result|
 |----|
 |![result](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/result.png)|

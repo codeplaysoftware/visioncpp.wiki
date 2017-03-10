@@ -162,6 +162,7 @@ In the image below we can see the left image, right image, and the depth map com
 |Image Left|Image Right|
 |----|----|
 |![image_left](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_l_color.png)|![image_right](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/tsukuba_r_color.png)|
+
 |Result|
 |----|
 |![result](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/result.png)|
