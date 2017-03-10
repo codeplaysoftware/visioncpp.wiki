@@ -157,7 +157,7 @@ cv::imshow("Depth Map", outputImage);
 ```
 
 ###Result
-In the image below we can see the left image, right image, and the depth map computed using the block matching algorithm. The parameters used were 11 for block size and 25 for maximum disparity.
+In the image below we can see the left image, right image, and the depth map computed using the block matching algorithm. The brighter is the color of the result image, closer it is to the camera. The parameters used were 11 for block size and 25 for maximum disparity.
 
 |Image Left|Image Right|
 |----|----|
