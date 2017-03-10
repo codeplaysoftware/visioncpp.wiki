@@ -133,8 +133,11 @@ After creating the expression tree, we can execute it. For the anisotropic diffu
 The steps above computed a simplified version of the anisotropic diffusion. The images below show the results. As we can see, it smooths the image preserving the edge information.
 
 |Reference Image[^itacoatiara]|
+|---|
 |![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara.png)|
+
 |Anisotropic Diffusion|
+|---|
 |![anisotropic](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara_anisotropic.png)|
 
  [^perona]: Perona, Pietro, and Jitendra Malik. "Scale-space and edge detection using anisotropic diffusion." IEEE Transactions on pattern analysis and machine intelligence 12.7 (1990): 629-639.
