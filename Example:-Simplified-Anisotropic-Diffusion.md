@@ -3,7 +3,7 @@
 
 This tutorial will show how to implement a simplified version of the Perona-Malik Anisotropic Diffusion[^perona]. This technique is capable of smoothing the image preserving the edge information. With this technique we can use to get a better edge detection and segmentation.
 
-It is a non-linear filter, and it smooths the image based in the neighbourhood. It uses the exponential function to determine how much smoothness it will apply in the region. 
+It is a non-linear filter, and it smooths the image based in the neighbourhood. It uses the exponential function to determine how much smoothness it will apply in the region.
 
 The equation below shows the equations to implement the simplified version of the Perona-Malik Anisotropic Diffusion.
 
@@ -133,13 +133,10 @@ After creating the expression tree, we can execute it. For the anisotropic diffu
 The steps above computed a simplified version of the anisotropic diffusion. The images below show the results. As we can see, it smooths the image preserving the edge information.
 
 |Reference Image[^itacoatiara]|
-|----|
 |![Reference Image](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara.png)|
 |Anisotropic Diffusion|
-|-----|
 |![anisotropic](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/itacoatiara_anisotropic.png)|
 
  [^perona]: Perona, Pietro, and Jitendra Malik. "Scale-space and edge detection using anisotropic diffusion." IEEE Transactions on pattern analysis and machine intelligence 12.7 (1990): 629-639.
 
 [^itacoatiara]: https://www.flickr.com/photos/marinelson/14980853050
-
