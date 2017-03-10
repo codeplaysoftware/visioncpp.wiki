@@ -17,11 +17,11 @@ The theory is really intuitive, however to find the correspondent pixels is the 
 
 In this tutorial we are going to implement a version which will only search in the left direction (assuming the cameras are in the same height and the second camera is at the right position) and sum of absolute difference as metric. There are two parameters to implement the block matching algorithm, the size of the block and the maximum disparity. The maximum disparity means the maximum number of pixels which will be searched. The bigger the block size the more accurate our result is, however it is computationally more expensive.
 
-[!block_matching_example](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/block_matching_example.png)
+![block_matching_example](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/block_matching_example.png)
 
 ###Implementation
 
-This algorithm can be implemented in parallel using VisionCpp since the search is executed independently for each pixel. 
+This algorithm can be implemented in parallel using VisionCpp since the search is executed independently for each pixel.
 
 Like all VisionCpp examples, first we need to initialize our terminal nodes. In the case of this example, we have the left and right images as input and the depth map as output.
 
@@ -30,12 +30,12 @@ Like all VisionCpp examples, first we need to initialize our terminal nodes. In 
 auto in_l =
     visioncpp::terminal<visioncpp::pixel::U8C1, COLS, ROWS,
                         visioncpp::memory_type::Buffer2D>(input_l.data);
- 
+
 // store the right image in the terminal node
 auto in_r =
     visioncpp::terminal<visioncpp::pixel::U8C1, COLS, ROWS,
                         visioncpp::memory_type::Buffer2D>(input_r.data);
- 
+
 // the node which gets the output data
 auto out =
     visioncpp::terminal<visioncpp::pixel::U8C1, COLS, ROWS,
@@ -48,7 +48,7 @@ Now we need to create the nodes that will convert the image to float and merge t
 // convert images to float
 auto fgrey_l = visioncpp::point_operation<visioncpp::OP_U8C1ToFloat>(in_l);
 auto fgrey_r = visioncpp::point_operation<visioncpp::OP_U8C1ToFloat>(in_r);
- 
+
 // merge images
 auto merge =
     visioncpp::point_operation<visioncpp::OP_Merge2Chns>(fgrey_l, fgrey_r);
@@ -76,7 +76,7 @@ struct Stereo_BMA {
     }
     return r;
   }
- 
+
   // Function to get block of size blockSize from (c,r) pixel
   template <typename T>
   void getBlock(const T& I, const int& c, const int& r, const int& layer,
@@ -101,20 +101,20 @@ struct Stereo_BMA {
     // get block from left image
     float block_l[blockSize * blockSize];
     getBlock(I, I.I_c, I.I_r, 0, block_l);
- 
+
     // start with best sum of absolute difference equals to infinity
     float bestSAD = std::numeric_limits<float>::infinity();
     int bestJ = I.I_c;
- 
+
     // for loop to find best match
     float block_r[blockSize * blockSize];
     for (int m = 0; m < maxDisp; m++) {
       // get block from right image
       getBlock(I, I.I_c - m, I.I_r, 1, block_r);
- 
+
       // sum of absolute difference
       float temp = SAD(block_l, block_r);
- 
+
       // store the smallest SAD
       if (temp < bestSAD) {
         bestSAD = temp;
@@ -142,7 +142,7 @@ The last step of the VisionCpp examples is always to assign the result to a term
 ```cpp
 // assign to the output
 auto exec = visioncpp::assign(out, display);
- 
+
 // execute expression tree
 visioncpp::execute<visioncpp::policy::Fuse, SM, SM, SM, SM>(exec, dev);
 ```
@@ -166,4 +166,3 @@ In the image below we can see the left image, right image, and the depth map com
 |Result|
 |----|
 |![result](https://raw.githubusercontent.com/wiki/codeplaysoftware/visioncpp/images/result.png)|
-
